@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(27, 39, 27);
+    color: rgb(248, 253, 251);
+    text-align: center;
+}
+header{
+    text-align:left;
+    background:  rgb(27, 39, 27);}
+section{
+    background-color: rgb(92, 116, 83);
+    padding: 30px;
+    margin:auto;
+    font-display:white;
+}
+.card{
+    image-rendering: auto;
+    image-orientation:right;
+}
+section1{
+    background-color: aquamarine;
+}
+nav a{
+  font: optional;
+}
+img{
+    display:flex;
+    display:class;
+    flex-direction: column;
+}
+footer{
+    background: rgba(170, 192, 159, 0.616);
+
+}
+@media screen {
+    
+}
